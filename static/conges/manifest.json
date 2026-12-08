@@ -1,0 +1,13 @@
+{
+  "name": "Congés – Les Bisounours",
+  "short_name": "Congés",
+  "start_url": "/conges/",
+  "scope": "/conges/",
+  "display": "standalone",
+  "background_color": "#F7F4FF",
+  "theme_color": "#F7F4FF",
+  "icons": [
+    { "src": "/images/logos/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/images/logos/icone.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
